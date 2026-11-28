@@ -1,9 +1,9 @@
 class AllbrewDogfood < Formula
   desc "Dogfood build of allbrew (drop-in allbrew command)"
   homepage "https://github.com/tariqwest/allbrew"
-  url "https://github.com/tariqwest/allbrew/archive/refs/tags/v0.0.38-dogfood.4.tar.gz"
-  sha256 "39db82ebdb837bbc44b3d2402d4a4c4101d131ccf6561455e4182284f92b3931"
-  version "0.0.38-dogfood.4"
+  url "https://github.com/tariqwest/allbrew/archive/refs/tags/v0.0.38-dogfood.5.tar.gz"
+  sha256 "8c611186c9735582dfa5ad555a0f571c47e7e6747f8f93815748e2760a26ccbe"
+  version "0.0.38-dogfood.5"
   license "MIT"
 
   livecheck do
