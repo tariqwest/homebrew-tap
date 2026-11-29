@@ -1,10 +1,10 @@
 class FmServer < Formula
   desc "Apple Foundation Models for Node.js — OpenAI-compatible HTTP server + CLI"
   homepage "https://github.com/tariqwest/fm-server"
-  url "https://github.com/tariqwest/fm-server/releases/download/v0.4.1/fm-server-prebuilt-arm64-apple-darwin-0.4.1.tar.gz"
-  sha256 "de8c527b2fd9c3657bdb5d61f817c33cabcc0741ab76c84863a5ba9c6ec76ea2"
+  url "https://github.com/tariqwest/fm-server/releases/download/v0.4.3/fm-server-prebuilt-arm64-apple-darwin-0.4.3.tar.gz"
+  sha256 "355d49bd3c394095990bf7fec4a3e4e9aa07b402c3a5025dab6b7b31b813268c"
   license "MIT"
-  version "0.4.1"
+  version "0.4.3"
 
   depends_on "node"
   on_macos do

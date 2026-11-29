@@ -1,8 +1,8 @@
 class FmAcp < Formula
   desc "ACP stdio adapter for Apple Foundation Models (Terminal-hosted fm serve + PCC)"
   homepage "https://github.com/tariqwest/fm-acp"
-  url "https://github.com/tariqwest/fm-acp/releases/download/v0.1.1/fm-acp-prebuilt-0.1.1.tar.gz"
-  sha256 "71672967ad53a83b25951b2b0faf80d1b856161a18cc6663fe161757751671aa"
+  url "https://github.com/tariqwest/fm-acp/releases/download/v0.2.0/fm-acp-prebuilt-0.2.0.tar.gz"
+  sha256 "2946526610ec54aad3ccbf0cb2c21c7c577c9b7fa519aa170481af5e5c3c4bd0"
   license "MIT"
 
   depends_on "bun"
@@ -47,9 +47,8 @@ class FmAcp < Formula
         - Fallback / npm-npx: Node + tsx (FM_ACP_RUNTIME=node)
 
       PCC happy path (default):
-        fm-acp auto-starts Terminal-hosted `fm serve` via cua-driver.
-        Grant Accessibility/Screen Recording to CuaDriver if prompted:
-          cua-driver permissions grant
+        fm-acp auto-starts Terminal-hosted `fm serve` via AppleScript.
+        Grant Terminal Automation permission if prompted.
 
       Disable auto-serve:
         export FM_ACP_AUTO_SERVE=0
